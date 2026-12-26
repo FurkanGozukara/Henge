@@ -1,3 +1,75 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Henge AI Video Studio: Character Swap, Motion Transfer and Head Swap
+
+**Open video studio by Alisson Anjos on ComfyUI and MiniMax H3. With the SECourses installer, a 12-second character swap took about 4 minutes on an RTX 5090.**
+
+<a href="https://www.patreon.com/posts/174217342"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Henge 1-Click Video Studio: Character Swap, Motion Transfer, Head Swap"></a>
+<a href="https://furkangozukara.com/apps/henge-1-click-video-studio-character-swap-motion-transfer-head-swap/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=yysvBBZEskM"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Henge 1-Click Video Studio: Character Swap, Motion Transfer, Head Swap](https://www.patreon.com/posts/174217342)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [alisson-anjos/Henge](https://github.com/alisson-anjos/Henge)
+
+Henge edits videos with AI in the browser. Give it a guide video and a few pictures, and it swaps the characters, transfers the motion, changes a head or makes the clip sharper. Alisson Anjos created it on top of ComfyUI and the MiniMax H3 model.
+
+The SECourses installer sets up the original Henge project with its own ComfyUI, Python, the models and precompiled libraries in one folder. It works on a Windows PC and on RunPod, Massed Compute and SimplePod.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=yysvBBZEskM"><img src="https://img.youtube.com/vi/yysvBBZEskM/maxresdefault.jpg" width="100%" alt="Which Henge Studio Fits Your Video? Motion Transfer, Character Swap or Head Swap"></a><br><a href="https://www.youtube.com/watch?v=yysvBBZEskM"><b>Which Henge Studio Fits Your Video? Motion Transfer, Character Swap or Head Swap</b></a><br><a href="https://furkangozukara.com/videos/my-husky-learned-to-dance-with-ai-motion-transfer-from-any-video-in/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=Bd5P7qz5wxU"><img src="https://img.youtube.com/vi/Bd5P7qz5wxU/maxresdefault.jpg" width="100%" alt="MiniMax H3 Now Edits Real Videos: Face Swap, New Backgrounds, Relight and Upscale"></a><br><a href="https://www.youtube.com/watch?v=Bd5P7qz5wxU"><b>MiniMax H3 Now Edits Real Videos: Face Swap, New Backgrounds, Relight and Upscale</b></a><br><a href="https://furkangozukara.com/videos/swap-the-face-background-and-lighting-of-your-own-video-with-ai/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Henge 1-Click Video Studio: Character Swap, Motion Transfer, Head Swap](https://furkangozukara.com/apps/henge-1-click-video-studio-character-swap-motion-transfer-head-swap/): Henge uses MiniMax H3 to swap characters, transfer motion, swap heads and sharpen videos; a 12 second Character Swap took about 4 minutes on an RTX 5090.
+- [MiniMax H3 ComfyUI Video Guide: Setup, VRAM and RTX 5090 Tests](https://furkangozukara.com/guides/minimax-h3-comfyui-swarmui-local-video-guide/): MiniMax H3 in ComfyUI or SwarmUI: files, VRAM by card, settings. RTX 5090, 5.2 s clip: 274.4 s stock 20 steps, 68.7 s 8-step preset, 46.9 s Tela Spark.
+- [Viggle Remake Character Swap in ComfyUI & SwarmUI: 1080p Tutorial](https://furkangozukara.com/apps/viggle-remake-character-swap-in-comfyui-swarmui-1080p-tutorial/): Viggle Remake presets for ComfyUI V155 and SwarmUI recast a TV scene with up to four photos at 1080p, with the camera, motion and original sound kept.
+- [AI Face Swap App Tutorials: Photos, Videos and Real Time](https://furkangozukara.com/playlists/ai-face-swap-app-tutorials-photos-videos-and-real-time/): Install and use open source AI face swap apps on your PC or a cloud GPU: swap faces in photos and videos, run real-time face swap.
+- [AI Video Generation and Animation Apps](https://furkangozukara.com/topics/ai-video/): Local and cloud AI video: Wan, FramePack, LTX, Ovi, CogVideoX, MiniMax H3, Henge video studio, talking avatars and lip sync, with 1-click installers and tutorials.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Higgsfield Genjutsu Character Replace Locally: ComfyUI & SwarmUI](https://www.patreon.com/posts/173243286)**: MiniMax H3 Genjutsu presets replace the person in any video with your own character from one image, keeping the clip's motion, camera and original sound. ([guide](https://furkangozukara.com/apps/higgsfield-genjutsu-character-replace-locally-comfyui-swarmui/))
+- **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**: ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models. ([guide](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/))
+- **[VisoMaster Fusion 1-Click Installer: 0-Shot Face Swap & Deep Fake App](https://www.patreon.com/posts/121570322)**: VisoMaster Fusion is a state of the art face swap studio for images, video, webcam and VR180 footage, now with DeepFaceLab DFM model support and TensorRT. ([guide](https://furkangozukara.com/apps/visomaster-fusion-1-click-installer-0-shot-face-swap-deep-fake-app/))
+
+## ❓ Questions and answers
+
+**How do I install Henge on Windows?**
+
+Download the zip from the [Henge post on Patreon](https://www.patreon.com/posts/174217342), extract it and run the Windows installer. It also has a model downloader.
+
+**How long does a video take in Henge?**
+
+On an RTX 5090, a 12-second Character Swap took 4 minutes 9 seconds and a 12-second Head Swap 3 minutes 3 seconds, planning included.
+
+**Can Henge change several people in one video?**
+
+Yes. Click each person, and SAM 3.1 tracks them so that each one becomes their own character.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # Henge
 
 **Swap · Motion · Transform.** An open-source video studio on ComfyUI and MiniMax H3: give it one guide video and a
